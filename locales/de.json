@@ -1,0 +1,17 @@
+{
+  "shot_denied": "Dir fehlt die Berechtigung.",
+  "shot_usage": "Benutze /%s [Spieler-ID]",
+  "shot_offline": "Spieler %s ist nicht online.",
+  "shot_cooldown": "Warte kurz vor dem nächsten.",
+  "shot_working": "Screenshot von %s wird erstellt...",
+  "shot_sent": "Screenshot von %s wurde an den Webhook gesendet.",
+  "shot_saved": "Screenshot von %s als %s gespeichert.",
+  "shot_failed": "Screenshot von %s fehlgeschlagen: %s",
+  "err_timeout": "keine Antwort (das Spiel blockiert es evtl.)",
+  "err_too_big": "das Bild ist zu groß",
+  "err_invalid": "das Bild ist ungültig",
+  "err_dropped": "der Spieler hat den Server verlassen",
+  "err_offline": "der Spieler ist nicht online",
+  "err_no_webhook": "kein Webhook gesetzt (rsg_screenshot_webhook in der server.cfg setzen)",
+  "err_save": "die Datei konnte nicht gespeichert werden"
+}

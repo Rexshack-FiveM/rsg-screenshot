@@ -1,0 +1,17 @@
+{
+  "shot_denied": "権限がありません。",
+  "shot_usage": "/%s [プレイヤーID] を使用してください",
+  "shot_offline": "プレイヤー %s はオンラインではありません。",
+  "shot_cooldown": "次の実行まで少しお待ちください。",
+  "shot_working": "%s のスクリーンショットを撮影中...",
+  "shot_sent": "%s のスクリーンショットをWebhookに送信しました。",
+  "shot_saved": "%s のスクリーンショットを %s として保存しました。",
+  "shot_failed": "%s のスクリーンショットに失敗しました: %s",
+  "err_timeout": "応答なし（ゲームがブロックしている可能性があります）",
+  "err_too_big": "画像が大きすぎます",
+  "err_invalid": "画像が無効です",
+  "err_dropped": "プレイヤーが退出しました",
+  "err_offline": "プレイヤーはオンラインではありません",
+  "err_no_webhook": "Webhookが未設定です（server.cfgでrsg_screenshot_webhookを設定）",
+  "err_save": "ファイルを保存できませんでした"
+}

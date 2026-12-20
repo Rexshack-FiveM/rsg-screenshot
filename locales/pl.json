@@ -1,0 +1,17 @@
+{
+  "shot_denied": "Nie masz uprawnień.",
+  "shot_usage": "Użyj /%s [id gracza]",
+  "shot_offline": "Gracz %s nie jest online.",
+  "shot_cooldown": "Poczekaj chwilę przed kolejnym.",
+  "shot_working": "Robienie zrzutu ekranu gracza %s...",
+  "shot_sent": "Zrzut ekranu gracza %s wysłano do webhooka.",
+  "shot_saved": "Zrzut ekranu gracza %s zapisano jako %s.",
+  "shot_failed": "Zrzut ekranu gracza %s nie powiódł się: %s",
+  "err_timeout": "brak odpowiedzi (gra może to blokować)",
+  "err_too_big": "obraz jest za duży",
+  "err_invalid": "obraz jest nieprawidłowy",
+  "err_dropped": "gracz wyszedł",
+  "err_offline": "gracz nie jest online",
+  "err_no_webhook": "nie ustawiono webhooka (ustaw rsg_screenshot_webhook w server.cfg)",
+  "err_save": "nie udało się zapisać pliku"
+}

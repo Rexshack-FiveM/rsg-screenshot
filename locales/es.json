@@ -1,0 +1,17 @@
+{
+  "shot_denied": "No tienes permiso.",
+  "shot_usage": "Usa /%s [id del jugador]",
+  "shot_offline": "El jugador %s no está conectado.",
+  "shot_cooldown": "Espera un momento antes del siguiente.",
+  "shot_working": "Haciendo una captura de %s...",
+  "shot_sent": "Captura de %s enviada al webhook.",
+  "shot_saved": "Captura de %s guardada como %s.",
+  "shot_failed": "La captura de %s falló: %s",
+  "err_timeout": "sin respuesta (el juego puede estar bloqueándola)",
+  "err_too_big": "la imagen es demasiado grande",
+  "err_invalid": "la imagen no es válida",
+  "err_dropped": "el jugador se fue",
+  "err_offline": "el jugador no está conectado",
+  "err_no_webhook": "no hay webhook (define rsg_screenshot_webhook en server.cfg)",
+  "err_save": "no se pudo guardar el archivo"
+}

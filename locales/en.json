@@ -1,0 +1,17 @@
+{
+  "shot_denied": "You do not have permission.",
+  "shot_usage": "Use /%s [player id]",
+  "shot_offline": "Player %s is not online.",
+  "shot_cooldown": "Wait a moment before the next one.",
+  "shot_working": "Taking a screenshot of %s...",
+  "shot_sent": "Screenshot of %s sent to the webhook.",
+  "shot_saved": "Screenshot of %s saved as %s.",
+  "shot_failed": "Screenshot of %s failed: %s",
+  "err_timeout": "no answer (the game may be blocking it)",
+  "err_too_big": "the picture is too large",
+  "err_invalid": "the picture is not valid",
+  "err_dropped": "the player left",
+  "err_offline": "the player is not online",
+  "err_no_webhook": "no webhook set (set rsg_screenshot_webhook in server.cfg)",
+  "err_save": "the file could not be saved"
+}

@@ -1,0 +1,17 @@
+{
+  "shot_denied": "Δεν έχεις άδεια.",
+  "shot_usage": "Χρήση: /%s [id παίκτη]",
+  "shot_offline": "Ο παίκτης %s δεν είναι online.",
+  "shot_cooldown": "Περίμενε λίγο πριν το επόμενο.",
+  "shot_working": "Λήψη στιγμιότυπου του %s...",
+  "shot_sent": "Το στιγμιότυπο του %s στάλθηκε στο webhook.",
+  "shot_saved": "Το στιγμιότυπο του %s αποθηκεύτηκε ως %s.",
+  "shot_failed": "Το στιγμιότυπο του %s απέτυχε: %s",
+  "err_timeout": "καμία απάντηση (το παιχνίδι ίσως το μπλοκάρει)",
+  "err_too_big": "η εικόνα είναι πολύ μεγάλη",
+  "err_invalid": "η εικόνα δεν είναι έγκυρη",
+  "err_dropped": "ο παίκτης αποχώρησε",
+  "err_offline": "ο παίκτης δεν είναι online",
+  "err_no_webhook": "δεν έχει οριστεί webhook (όρισε το rsg_screenshot_webhook στο server.cfg)",
+  "err_save": "το αρχείο δεν αποθηκεύτηκε"
+}

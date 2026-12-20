@@ -1,0 +1,17 @@
+{
+  "shot_denied": "Je hebt geen toestemming.",
+  "shot_usage": "Gebruik /%s [speler-id]",
+  "shot_offline": "Speler %s is niet online.",
+  "shot_cooldown": "Wacht even voor de volgende.",
+  "shot_working": "Screenshot van %s maken...",
+  "shot_sent": "Screenshot van %s naar de webhook gestuurd.",
+  "shot_saved": "Screenshot van %s opgeslagen als %s.",
+  "shot_failed": "Screenshot van %s mislukt: %s",
+  "err_timeout": "geen antwoord (de game blokkeert het misschien)",
+  "err_too_big": "de afbeelding is te groot",
+  "err_invalid": "de afbeelding is ongeldig",
+  "err_dropped": "de speler is vertrokken",
+  "err_offline": "de speler is niet online",
+  "err_no_webhook": "geen webhook ingesteld (stel rsg_screenshot_webhook in in server.cfg)",
+  "err_save": "het bestand kon niet worden opgeslagen"
+}

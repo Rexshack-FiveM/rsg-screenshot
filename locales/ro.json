@@ -1,0 +1,17 @@
+{
+  "shot_denied": "Nu ai permisiunea.",
+  "shot_usage": "Folosește /%s [id jucător]",
+  "shot_offline": "Jucătorul %s nu este online.",
+  "shot_cooldown": "Așteaptă puțin înainte de următoarea.",
+  "shot_working": "Se face o captură de ecran a lui %s...",
+  "shot_sent": "Captura lui %s a fost trimisă la webhook.",
+  "shot_saved": "Captura lui %s a fost salvată ca %s.",
+  "shot_failed": "Captura lui %s a eșuat: %s",
+  "err_timeout": "niciun răspuns (jocul poate o blochează)",
+  "err_too_big": "imaginea este prea mare",
+  "err_invalid": "imaginea nu este validă",
+  "err_dropped": "jucătorul a plecat",
+  "err_offline": "jucătorul nu este online",
+  "err_no_webhook": "niciun webhook setat (setează rsg_screenshot_webhook în server.cfg)",
+  "err_save": "fișierul nu a putut fi salvat"
+}

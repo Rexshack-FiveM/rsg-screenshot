@@ -1,0 +1,8 @@
+{
+  "name": "rsg-screenshot-build",
+  "private": true,
+  "description": "Builds html/capture.js: bundles capture.js with @citizenfx/three",
+  "scripts": { "build": "esbuild capture.js --bundle --minify --format=iife --target=chrome90 --outfile=../html/capture.js" },
+  "dependencies": { "@citizenfx/three": "0.100.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
