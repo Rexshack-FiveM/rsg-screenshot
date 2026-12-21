@@ -138,8 +138,8 @@ end
 exports('Upload', upload)
 
 ---------------------------------------------------------------- /screenshot
-local function reply(src, text)
-    if src == 0 then print('[rsg-screenshot] ' .. text) else TriggerClientEvent('rsg-core:client:notify', src, text) end
+local function reply(src, text, kind)
+    if src == 0 then print('[rsg-screenshot] ' .. text) else exports['rsg-core']:Notify(src, text, kind or 'info') end
 end
 
 local function allowed(src)
@@ -156,20 +156,20 @@ end
 
 if Config.Command.enabled then
     RegisterCommand(Config.Command.name, function(src, args)
-        if not allowed(src) then return reply(src, L('shot_denied')) end
+        if not allowed(src) then return reply(src, L('shot_denied'), 'error') end
         local target = tonumber(args[1])
-        if not target then return reply(src, L('shot_usage', Config.Command.name)) end
-        if not GetPlayerName(target) then return reply(src, L('shot_offline', args[1])) end
+        if not target then return reply(src, L('shot_usage', Config.Command.name), 'warn') end
+        if not GetPlayerName(target) then return reply(src, L('shot_offline', args[1]), 'warn') end
         local now = os.time()
-        if src ~= 0 and stamps[src] and now - stamps[src] < Config.Command.cooldown then return reply(src, L('shot_cooldown')) end
+        if src ~= 0 and stamps[src] and now - stamps[src] < Config.Command.cooldown then return reply(src, L('shot_cooldown'), 'warn') end
         stamps[src] = now
         local name = GetPlayerName(target)
         reply(src, L('shot_working', name))
         local admin = src == 0 and 'console' or GetPlayerName(src)
         local url = GetConvar('rsg_screenshot_webhook', '')
         local function done(ok, detail)
-            if not ok then return reply(src, L('shot_failed', name, reason(detail))) end
-            reply(src, url ~= '' and L('shot_sent', name) or L('shot_saved', name, tostring(detail)))
+            if not ok then return reply(src, L('shot_failed', name, reason(detail)), 'error') end
+            reply(src, url ~= '' and L('shot_sent', name) or L('shot_saved', name, tostring(detail)), 'success')
             if Config.LogCommand then
                 core:Log('screenshot', 'capture', { src = src ~= 0 and src or nil, target = target, title = 'Screenshot taken', level = 'admin',
                     fields = { { name = 'Player', value = ('%s (id %d)'):format(name, target) }, { name = 'By', value = admin } } })

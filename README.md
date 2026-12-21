@@ -31,3 +31,6 @@ See DOCS.md for options, limits and security.
 The capture page bundles `@citizenfx/three` (MIT, see `html/THREE-LICENSE.txt`) and draws the game view the way citizenfx/screenshot-basic (MIT) does. The code itself is new.
 
 Support: https://buymeacoffee.com/rexshack and https://rexshack.tebex.store
+
+## Notifications (1.1.0)
+Messages to the player now use rsg-core's notification system (needs rsg-core 2.11.0 or newer): each one has a type (info, success, warning or error) and, where it helps, an icon, and players can review them with `/notifications` or silence the quiet ones with `/dnd`. No settings or behaviour changed.
