@@ -81,6 +81,7 @@ RegisterNetEvent('rsg-screenshot:server:result', function(token, data, err)
 end)
 
 local function drop(src)
+    stamps[src] = nil
     for token, p in pairs(pending) do if p.src == src then finish(token, nil, 'dropped') end end
 end
 AddEventHandler('playerDropped', function() drop(source) end)

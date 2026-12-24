@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-screenshot'
 author 'RexShack'
-version '1.1.0'
+version '1.1.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-screenshot'
 description 'RSG screenshot for FiveM for GTA V Enhanced: capture a player screen from the server, save it, post it to a Discord webhook, and a staff /screenshot command'
 shared_scripts { '@rsg-core/shared/locale.lua', 'shared/config.lua' }
